@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#F7F0E3"/>
+  <rect x="16" y="16" width="480" height="480" rx="64" fill="#8A3B21"/>
+  <rect x="16" y="16" width="480" height="480" rx="64" fill="none" stroke="#C9A227" stroke-width="12"/>
+  <!-- gopuram / temple silhouette -->
+  <g fill="#F7F0E3">
+    <polygon points="150,200 150,330 256,330 256,200"/>
+    <polygon points="184,120 256,20 328,120"/>
+    <polygon points="208,80 256,32 304,80"/>
+    <circle cx="256" cy="150" r="26" fill="#C9A227"/>
+    <path d="M120,330 h272 v40 h-272 z"/>
+  </g>
+  <g fill="#C9A227">
+    <rect x="196" y="360" width="120" height="14" rx="7"/>
+    <rect x="176" y="384" width="160" height="14" rx="7"/>
+    <rect x="156" y="408" width="200" height="14" rx="7"/>
+  </g>
+  <text x="256" y="472" font-family="Georgia, serif" font-size="30" fill="#F7F0E3" text-anchor="middle" font-style="italic">Explore South</text>
+</svg>

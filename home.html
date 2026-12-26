@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#8A3B21" />
+  <meta name="description" content="Explore South - authentic South India travel guide. Temples, food, culture, wellness and local experiences." />
+  <title>Explore South - Experience South India Like a Local</title>
+  <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="assets/img/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <section class="hero">
+    <div class="container">
+      <h1 data-i18n="home.heroTitle"><em>Discover South India,</em> like a local</h1>
+      <p class="lede" data-i18n="home.heroSubtitle">Temples, flavours, festivals and hidden corners - curated by people who call it home.</p>
+
+      <form class="search-bar" id="home-search" role="search">
+        <input type="search" id="home-search-input" placeholder="Search places, food, temples..."
+               aria-label="Search places" data-i18n-placeholder="home.searchPlaceholder" />
+        <button type="submit" data-i18n="search">Search</button>
+      </form>
+
+      <p class="search-meta" id="search-meta"></p>
+    </div>
+  </section>
+
+  <div class="divider-band"></div>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="home.featured">Featured destinations</p>
+        <h2 data-i18n="home.featured">Featured destinations</h2>
+      </div>
+      <div class="place-grid" id="featured-grid">
+        <div class="skeleton" style="height:340px;"></div>
+        <div class="skeleton" style="height:340px;"></div>
+        <div class="skeleton" style="height:340px;"></div>
+      </div>
+      <p class="text-center mt-4"><a class="btn btn-gold" href="places.html" data-i18n="home.exploreAll">Explore all places</a></p>
+    </div>
+  </section>
+
+  <section class="section section--tint">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="home.whyTitle">Why travel South India?</p>
+        <h2 data-i18n="home.whyTitle">Why travel South India?</h2>
+        <p data-i18n="home.whyIntro">South India is not one destination but many moods - six states, a dozen languages, millennia of temples, and some of the planet's best food.</p>
+      </div>
+      <div class="pillar-grid">
+        <div class="pillar">
+          <div class="pillar-icon">🛕</div>
+          <h3 data-i18n="home.pillar1Title">Sacred & ancient</h3>
+          <p data-i18n="home.pillar1Text">From Hampi's boulders to Thanjavur's great tower, living temples and lost empires.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">🌶️</div>
+          <h3 data-i18n="home.pillar2Title">Spice & flavour</h3>
+          <p data-i18n="home.pillar2Text">Biryani in Hyderabad, dosas in Mysore, meen curry in Kochi - food is the story.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">🌿</div>
+          <h3 data-i18n="home.pillar3Title">Nature's bounty</h3>
+          <p data-i18n="home.pillar3Text">Backwaters, coffee hills, beaches and jungles - all within a few hours of each other.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">🏡</div>
+          <h3 data-i18n="home.pillar4Title">Live the local life</h3>
+          <p data-i18n="home.pillar4Text">Stay in plantations, eat where locals eat, and travel by the same trains they ride.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container">
+      <h2 data-i18n="home.ctaTitle">Ready for the road?</h2>
+      <p data-i18n="home.ctaText">Pick your visit date, check weather and crowds, and go.</p>
+      <a class="btn btn-gold" href="places.html" data-i18n="home.ctaButton">Start exploring</a>
+    </div>
+  </section>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand"><img src="assets/img/icon.svg" alt="Explore South" /> Explore South</div>
+          <p data-i18n="footer.about">Explore South is a passion project to help every traveller - Indian and foreign alike - see South India the way locals do.</p>
+          <p data-i18n="footer.placeholder" style="font-style:italic;">Photos and details are verified where possible and updated as they change.</p>
+        </div>
+        <div>
+          <h4 data-i18n="nav.places">Browse Places</h4>
+          <ul id="footer-states"></ul>
+        </div>
+        <div>
+          <h4 data-i18n="nav.language">Language</h4>
+          <ul id="footer-langs"></ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.made">Crafted with warmth across South India</span>
+        <span data-i18n="footer.disclaimer">Emergency numbers are indicative. Always verify with official sources.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>

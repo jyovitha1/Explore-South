@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>e2e</title></head>
+<body>
+<script>
+  localStorage.setItem('exploreSouth.user', JSON.stringify({ name: 'Tester', email: 't@example.com', guest: false }));
+  localStorage.setItem('exploreSouth.lang', 'en');
+  location.replace(new URLSearchParams(location.search).get('page') || 'home.html');
+</script>
+</body>
+</html>

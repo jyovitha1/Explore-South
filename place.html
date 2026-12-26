@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#8A3B21" />
+  <meta name="description" content="Explore South - place guide." />
+  <title>Place - Explore South</title>
+  <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="assets/img/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/lib/leaflet/leaflet.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <main id="place-content">
+    <div class="container" style="padding:80px 0;">
+      <div class="skeleton" style="height:320px;"></div>
+      <div class="skeleton mt-2" style="height:120px;"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand"><img src="assets/img/icon.svg" alt="Explore South" /> Explore South</div>
+          <p data-i18n="footer.about">Explore South is a passion project to help every traveller - Indian and foreign alike - see South India the way locals do.</p>
+          <p data-i18n="footer.placeholder" style="font-style:italic;">Photos and details are verified where possible and updated as they change.</p>
+        </div>
+        <div>
+          <h4 data-i18n="nav.places">Browse Places</h4>
+          <ul id="footer-states"></ul>
+        </div>
+        <div>
+          <h4 data-i18n="nav.language">Language</h4>
+          <ul id="footer-langs"></ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.made">Crafted with warmth across South India</span>
+        <span data-i18n="footer.disclaimer">Emergency numbers are indicative. Always verify with official sources.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox">
+    <button class="close" id="lb-close" aria-label="Close">&times;</button>
+    <button class="nav-btn prev" id="lb-prev" aria-label="Previous">&#8249;</button>
+    <img id="lb-img" src="" alt="Gallery image" />
+    <button class="nav-btn next" id="lb-next" aria-label="Next">&#8250;</button>
+  </div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/lib/leaflet/leaflet.js"></script>
+  <script src="assets/js/place.js"></script>
+</body>
+</html>

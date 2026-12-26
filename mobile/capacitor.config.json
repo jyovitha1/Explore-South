@@ -1,0 +1,10 @@
+{
+  "appId": "com.exploresouth.app",
+  "appName": "Explore South",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#F7F0E3"
+  }
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#8A3B21" />
+  <meta name="description" content="Browse all South Indian destinations in Explore South." />
+  <title>Browse Places - Explore South</title>
+  <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="assets/img/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="places.title">Browse places</p>
+        <h2 data-i18n="places.title">Browse places</h2>
+        <p data-i18n="places.subtitle">Every place in this app comes from one spreadsheet-style data table. Add a row, and a new destination appears here automatically.</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="field">
+          <input type="search" id="place-search" placeholder="Search places..." data-i18n-placeholder="home.searchPlaceholder" />
+        </div>
+        <div class="field">
+          <select id="state-filter" data-i18n-title="places.allStates"></select>
+        </div>
+        <div class="field">
+          <select id="tag-filter"></select>
+        </div>
+      </div>
+
+      <div class="tag-pills" id="tag-pills"></div>
+
+      <p class="result-count" id="result-count"></p>
+      <div class="place-grid" id="places-grid">
+        <div class="skeleton" style="height:340px;"></div>
+        <div class="skeleton" style="height:340px;"></div>
+        <div class="skeleton" style="height:340px;"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand"><img src="assets/img/icon.svg" alt="Explore South" /> Explore South</div>
+          <p data-i18n="footer.about">Explore South is a passion project to help every traveller - Indian and foreign alike - see South India the way locals do.</p>
+          <p data-i18n="footer.placeholder" style="font-style:italic;">Photos and details are verified where possible and updated as they change.</p>
+        </div>
+        <div>
+          <h4 data-i18n="nav.places">Browse Places</h4>
+          <ul id="footer-states"></ul>
+        </div>
+        <div>
+          <h4 data-i18n="nav.language">Language</h4>
+          <ul id="footer-langs"></ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.made">Crafted with warmth across South India</span>
+        <span data-i18n="footer.disclaimer">Emergency numbers are indicative. Always verify with official sources.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/places.js"></script>
+</body>
+</html>

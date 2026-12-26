@@ -1,0 +1,11 @@
+server/config.json
+.env
+.env.*
+*.jks
+*.keystore
+keystore.properties
+*.apk
+F/
+node_modules/
+mobile/android/app/build/
+mobile/android/capacitor-cordova-android-plugins/build/
